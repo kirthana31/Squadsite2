@@ -1,0 +1,121 @@
+/* Reset some default styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Body styling */
+body {
+  background-color: #f9fafc;
+  color: #333;
+  line-height: 1.7;
+  padding: 30px;
+}
+
+/* Centered main heading */
+h1 {
+  color: #2b5aa0;
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 20px;
+}
+
+/* Subheadings */
+h2 {
+  color: #1f3b73;
+  margin-top: 30px;
+  margin-bottom: 10px;
+  border-left: 5px solid #2b5aa0;
+  padding-left: 10px;
+}
+
+/* Smaller headings */
+h3, h4, h5 {
+  color: #334e87;
+  margin-top: 15px;
+  margin-bottom: 8px;
+}
+
+/* Paragraphs */
+p {
+  margin-bottom: 15px;
+  text-align: justify;
+  font-size: 16px;
+}
+
+/* Lists */
+ul, ol {
+  margin-left: 40px;
+  margin-bottom: 15px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+/* Links */
+a {
+  color: #e63946;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  font-size: 15px;
+}
+
+th {
+  background-color: #2b5aa0;
+  color: #fff;
+}
+
+tr:nth-child(even) {
+  background-color: #f1f5fb;
+}
+
+/* Highlight important keywords */
+b, bold {
+  color: #1a3a8a;
+}
+
+/* THANK YOU section */
+h2:last-of-type {
+  text-align: center;
+  color: #1f3b73;
+  margin-top: 40px;
+  letter-spacing: 2px;
+}
+
+/* Add smooth scroll and soft hover effects */
+html {
+  scroll-behavior: smooth;
+}
+
+p:hover, li:hover {
+  background-color: #f5f7ff;
+  transition: 0.3s;
+}
+
+/* Add card-like spacing for readability */
+body > h2, body > p, table, ul, ol {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  margin-bottom: 20px;
+}
